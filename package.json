@@ -59,8 +59,8 @@
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.4",
-    "@changesets/cli": "^2.31.1",
     "@axe-core/playwright": "^4.12.1",
+    "@changesets/cli": "^2.31.1",
     "@playwright/test": "^1.61.1",
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "^16.1.0",
@@ -79,5 +79,5 @@
     "vitest": "^4.1.10",
     "yaml": "^2.8.2"
   },
-  "packageManager": "pnpm@10.17.1"
+  "packageManager": "pnpm@12.25.1"
 }
