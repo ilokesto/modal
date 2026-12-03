@@ -1,5 +1,11 @@
 # @ilokesto/modal
 
+## 2.1.0
+
+### Minor Changes
+
+- 1acd992: Upgrade Overlay to its Store v3-compatible release while retaining the existing modal API and behavior.
+
 ## 2.0.4
 
 ### Patch Changes
